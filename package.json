@@ -24,7 +24,7 @@
     "@angular/platform-server": "^20.3.2",
     "@angular/router": "^20.3.2",
     "@angular/service-worker": "^20.3.2",
-    "@angular/ssr": "^20.3.3",
+    "@angular/ssr": "^20.3.8",
     "@awesome.me/kit-2e7e02d1b1": "^1.0.6",
     "@awesome.me/webawesome": "^3.0.0",
     "@fortawesome/fontawesome-free": "^7.0.1",
